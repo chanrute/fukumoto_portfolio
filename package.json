@@ -9,7 +9,7 @@
     "babel": "^6.23.0",
     "cache-base": "^4.0.0",
     "eslint": "^9.15.0",
-    "firebase": "^10.14.1",
+    "firebase": "^12.8.0",
     "firebase-admin": "^13.0.1",
     "firebase-functions": "^3.24.1",
     "g": "^2.0.1",
